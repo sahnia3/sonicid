@@ -1,0 +1,52 @@
+# Environment & secrets
+.env
+.env.local
+.env.*.local
+
+# Go
+bin/
+api
+api_bin
+*.exe
+*.test
+*.out
+coverage.out
+
+# Python
+.venv/
+venv/
+*.pyc
+__pycache__/
+*.db
+.pytest_cache/
+.ruff_cache/
+
+# Next.js
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/dist/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE / local tooling
+.idea/
+.vscode/
+.claude/
+*.swp
+*.swo
+
+# Docker volumes
+pgdata/
+
+# Ingestion artifacts
+data/
+*.mp3
+*.wav
+*.flac
+!services/fingerprint/tests/fixtures/*.wav
+
+# Logs
+*.log

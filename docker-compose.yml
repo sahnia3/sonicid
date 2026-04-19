@@ -1,0 +1,35 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: sonicid_postgres
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-sonicid}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-sonicid}
+      POSTGRES_DB: ${POSTGRES_DB:-sonicid}
+    ports:
+      - "${POSTGRES_PORT:-5432}:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-sonicid} -d ${POSTGRES_DB:-sonicid}"]
+      interval: 3s
+      timeout: 3s
+      retries: 10
+
+  fingerprint:
+    build:
+      context: ./services/fingerprint
+      dockerfile: Dockerfile
+    container_name: sonicid_fingerprint
+    ports:
+      - "${FINGERPRINT_PORT:-8001}:8001"
+    environment:
+      PORT: 8001
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://localhost:8001/health"]
+      interval: 5s
+      timeout: 3s
+      retries: 5
+
+volumes:
+  pgdata:

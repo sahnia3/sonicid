@@ -1,0 +1,3 @@
+DROP TABLE IF EXISTS query_events;
+DROP TABLE IF EXISTS fingerprints;
+DROP TABLE IF EXISTS songs;
