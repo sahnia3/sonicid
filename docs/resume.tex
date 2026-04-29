@@ -1,0 +1,149 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+\documentclass[letterpaper,11pt]{article}
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage[left=0.5in,top=0.25in,right=0.5in,bottom=0.25in]{geometry}
+\input{glyphtounicode}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-8pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+\pdfgentounicode=1
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-6pt}}
+%-------------------------------------------
+\begin{document}
+%----------HEADING----------
+\begin{center}
+    \textbf{\Huge \scshape Aditya Sahni} \\ \vspace{2pt}
+    \small +1 905-920-3228 $|$ \href{mailto:sahni.aditya5096@gmail.com}{\underline{sahni.aditya5096@gmail.com}} $|$
+    \href{https://linkedin.com/in/sahniaditya}{\underline{linkedin.com/in/sahniaditya}} $|$
+    \href{https://github.com/sahnia3}{\underline{github.com/sahnia3}} $|$
+    \href{https://www.adityasahni.com}{\underline{adityasahni.com}}
+\end{center}
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {McMaster University}{Hamilton, Ontario}
+      {B.A.Sc. Honors Computer Science, Minor in Statistics}{Aug. 2022 -- July 2027}
+  \resumeSubHeadingListEnd
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {TD Bank}{Toronto, Ontario}
+      {Software Engineer Co-op}{Sept 2025 -- Dec 2025}
+      \resumeItemListStart
+        \resumeItem{Built an automated ETL pipeline with \textbf{Power Automate} to extract unstructured Confluence data and transform it into SQL-ready CSV formats, cutting manual data entry time by \textbf{90\%}.}
+        \resumeItem{Developed \textbf{SQL stored procedures} to process live TMX user requests, automating security categorizations (Blocklist, Watchlist, Safelist) and replacing a legacy manual tracking workflow.}
+        \resumeItem{Reduced \textbf{5+ hours of weekly} manual work by writing \textbf{Python} validation scripts that enforce data integrity checks prior to database ingestion.}
+        \resumeItem{Designed a \textbf{Power BI} dashboard tracking aggregator login trends and SLA metrics; tuned \textbf{DAX} queries to cut report refresh time.}
+      \resumeItemListEnd
+    \resumeSubheading
+      {DocOnline Health India Pvt. Ltd.}{Mumbai, India}
+      {Assistant Software Developer}{May 2024 -- Sep 2024}
+      \resumeItemListStart
+        \resumeItem{Built \textbf{REST APIs} in \textbf{Node.js} with a \textbf{PostgreSQL} backend for a medical data aggregation platform serving live patient data validation.}
+        \resumeItem{Deployed a cloud backend on \textbf{AWS S3}, \textbf{Lambda}, and \textbf{EC2}, reducing operational infrastructure overhead by over \textbf{30\%}.}
+        \resumeItem{Integrated unit tests into the \textbf{CI/CD pipeline} with \textbf{GitHub Actions}, catching regressions earlier and accelerating feature delivery.}
+      \resumeItemListEnd
+    \resumeSubheading
+      {Axesou\'{a}r Jewellery}{Hamilton, Ontario}
+      {Full-Stack Web Developer (Freelance)}{Jan 2025 -- March 2025}
+      \resumeItemListStart
+        \resumeItem{Built a \textbf{React.js} and \textbf{Node.js/MongoDB} e-commerce platform managing 120+ SKUs; optimized assets to improve Core Web Vitals (LCP) by \textbf{60\%} and increase session retention.}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+%-----------PROJECTS-----------
+\section{Projects}
+    \resumeSubHeadingListStart
+      \resumeProjectHeading
+          {\textbf{MapleRewards | Consumer Credit Card \& Travel SaaS Platform} $|$ \emph{Go, Next.js, Redis, PostgreSQL}}{}
+          \resumeItemListStart
+            \resumeItem{Building Canada's first native credit card optimization platform (92 cards, 19 loyalty programs) with a freemium model targeting \$820B+ in annual Canadian card spending.}
+            \resumeItem{Built a trip planner that scrapes live flight prices via \textbf{SerpAPI} and \textbf{Apify}, cross-references fares against 19 loyalty transfer matrices, and injects wallet context into an \textbf{LLM} to surface optimal point-vs-cash redemptions per route.}
+            \resumeItem{12 shipped features including a rewards optimizer, card wallet, spending tracker, and portfolio analysis; backend in \textbf{Go/Chi} with \textbf{PostgreSQL}, \textbf{Redis} caching, \textbf{Stripe} billing, and \textbf{Google OAuth}.}
+          \resumeItemListEnd
+
+      \resumeProjectHeading
+          {\textbf{Polymarket Trading Bot | Quantitative Trading Engine} $|$ \emph{Python, SQLite, System Design}}{}
+          \resumeItemListStart
+            \resumeItem{Built an autonomous trading system (3 major versions) with two independent pipelines — weather and macroeconomic derivatives — executing live capital across \textbf{13 parallel agents}.}
+            \resumeItem{Weather pipeline ingests GFS 31-member ensemble data, applies \textbf{Platt-calibrated probability} estimates with \textbf{Quarter-Kelly} sizing, and runs autonomously on 3-hour cycles with daily PDF reports to \textbf{Discord}.}
+            \resumeItem{Achieved a \textbf{net-positive realized P\&L} through a self-improving feedback loop: per-city threshold gates recalibrate after each resolution, with agentic \textbf{LLM}-driven anomaly detection cross-validating forecasts against real-world conditions.}
+          \resumeItemListEnd
+
+      \resumeProjectHeading
+          {\textbf{SonicID | Shazam-Style Audio Fingerprinting Engine} $|$ \emph{Python, Go, Next.js, PostgreSQL}}{}
+          \resumeItemListStart
+            \resumeItem{Implemented the \textbf{Wang 2003} audio identification algorithm from scratch: \textbf{STFT} spectrograms, 2D peak-picking constellation maps, and combinatorial hashing of anchor-target peak pairs into a 32-bit \textbf{BIGINT} index.}
+            \resumeItem{Designed a \textbf{polyglot architecture} — \textbf{Python FastAPI} (numpy/scipy/librosa) for DSP, \textbf{Go/Chi} for the high-throughput match path using \textbf{PostgreSQL} BTREE index lookups (\texttt{hash = ANY(\$1)}) and histogram voting over time-delta buckets.}
+            \resumeItem{Achieved \textbf{sub-200ms p50 query latency} on a 500-track index; built a \textbf{Next.js} frontend capturing raw PCM via \texttt{ScriptProcessorNode} + client-side WAV encoding to sidestep browser MediaRecorder incompatibilities.}
+          \resumeItemListEnd
+    \resumeSubHeadingListEnd
+%-----------PROGRAMMING SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages}{: Go, Python, TypeScript, JavaScript, Java, SQL, HTML/CSS} \\
+     \textbf{Frameworks}{: Next.js, React, Node.js, Gin, Chi, FastAPI, Flask, Tailwind CSS} \\
+     \textbf{Databases \& Cloud}{: PostgreSQL, Redis, MongoDB, SQLite, Supabase, AWS (EC2, S3, Lambda), Docker, Vercel} \\
+     \textbf{Tools \& Practices}{: Git, WebSockets, GitHub Actions, JWT, REST APIs, CI/CD, Microservices, Signal Processing}
+    }}
+ \end{itemize}
+%-------------------------------------------
+\end{document}
